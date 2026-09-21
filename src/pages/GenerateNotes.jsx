@@ -7,9 +7,10 @@ import { Sparkles, BookOpen, Layers, HelpCircle, BarChart2, GitFork, ArrowRight,
 export const GenerateNotes = () => {
   const [searchParams] = useSearchParams();
   const initialTopic = searchParams.get('topic') || '';
+  const initialSubject = searchParams.get('subject') || '';
  
-  const [subject, setSubject] = useState('Organic Chemistry');
-  const [courseClass, setCourseClass] = useState('CHEM 301');
+  const [subject, setSubject] = useState(initialSubject || 'Organic Chemistry');
+  const [courseClass, setCourseClass] = useState(initialSubject ? '' : 'CHEM 301');
   const [topic, setTopic] = useState(initialTopic || 'Electrophilic Aromatic Substitution & Ring Activation');
   const [mode, setMode] = useState('Detailed');
   const [difficulty, setDifficulty] = useState('Critical');

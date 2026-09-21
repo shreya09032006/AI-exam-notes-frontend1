@@ -302,7 +302,7 @@ export const PastPapersPage = () => {
                 {result.highYieldTopics.map((topic, idx) => (
                   <a
                     key={idx}
-                    href={`/generate?topic=${encodeURIComponent(topic)}`}
+                    href={`/generate?topic=${encodeURIComponent(topic)}&subject=${encodeURIComponent(result.subject)}`}
                     className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-rose-500/10 text-rose-700 dark:text-rose-300 text-xs font-bold border border-rose-500/20 hover:bg-rose-500/20 transition-all"
                   >
                     <span>{topic}</span>
