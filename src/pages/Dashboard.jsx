@@ -3,7 +3,7 @@ import { useNavigate, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useAppStore } from '../store/useAppStore';
 import { NoteCard } from '../components/NoteCard';
-import { Sparkles, BookOpen, Clock, Zap, FileText, ArrowRight, Calendar, TrendingUp, Bot, ShieldCheck } from 'lucide-react';
+import { Sparkles, BookOpen, Clock, Zap, FileText, ArrowRight, TrendingUp, Bot, ShieldCheck } from 'lucide-react';
  
 export const Dashboard = () => {
   const { user, notes, quizzes } = useAppStore();
@@ -74,12 +74,7 @@ export const Dashboard = () => {
           </h1>
           <div className="flex items-center gap-3 mt-2 flex-wrap text-xs font-medium text-on-surface-variant">
             <span>
-              You have <strong className="text-primary font-extrabold">{user?.credits ?? 18} credits</strong> remaining.
-            </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-outline-variant inline-block"></span>
-            <span className="inline-flex items-center gap-1.5 bg-rose-500/10 text-rose-600 dark:text-rose-400 font-extrabold px-3 py-1 rounded-full border border-rose-500/20 shadow-xs">
-              <Calendar className="w-3.5 h-3.5" />
-              {user?.upcomingExam?.subject || 'Organic Chemistry'} in {user?.upcomingExam?.daysLeft || 4} days
+              You have <strong className="text-primary font-extrabold">{user?.credits ?? 0} credits</strong> remaining.
             </span>
           </div>
         </div>

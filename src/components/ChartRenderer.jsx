@@ -14,9 +14,9 @@ import {
   Legend,
   ResponsiveContainer,
 } from 'recharts';
-
+ 
 const ACCENT_COLORS = ['#4f46e5', '#06b6d4', '#10b981', '#f59e0b', '#f43f5e', '#8b5cf6'];
-
+ 
 const CustomTooltip = ({ active, payload, label }) => {
   if (active && payload && payload.length) {
     return (
@@ -34,17 +34,17 @@ const CustomTooltip = ({ active, payload, label }) => {
   }
   return null;
 };
-
-export const ChartRenderer = ({ type = 'bar', title, data = [] }) => {
+ 
+export const ChartRenderer = ({ type = 'bar', title, data = [], hideXAxisLabels = false }) => {
   if (!data || data.length === 0) return null;
-
+ 
   const keys = Object.keys(data[0]).filter(
     (k) => k !== 'label' && k !== 'name' && k !== 'position' && k !== 'scenario'
   );
   const xAxisKey = Object.keys(data[0]).find(
     (k) => k === 'label' || k === 'name' || k === 'position' || k === 'scenario'
   ) || Object.keys(data[0])[0];
-
+ 
   return (
     <div className="bg-surface-container-lowest border border-outline-variant/40 rounded-3xl p-6 my-6 shadow-sm space-y-4">
       {title && (
@@ -60,7 +60,7 @@ export const ChartRenderer = ({ type = 'bar', title, data = [] }) => {
           {type === 'line' ? (
             <LineChart data={data} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="currentColor" opacity={0.1} />
-              <XAxis dataKey={xAxisKey} tick={{ fontSize: 11, fill: 'currentColor' }} opacity={0.7} />
+              <XAxis dataKey={xAxisKey} tick={hideXAxisLabels ? false : { fontSize: 11, fill: 'currentColor' }} opacity={0.7} />
               <YAxis tick={{ fontSize: 11, fill: 'currentColor' }} opacity={0.7} />
               <Tooltip content={<CustomTooltip />} />
               <Legend wrapperStyle={{ fontSize: '11px', paddingTop: '10px' }} />
@@ -99,7 +99,7 @@ export const ChartRenderer = ({ type = 'bar', title, data = [] }) => {
           ) : (
             <BarChart data={data} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="currentColor" opacity={0.1} />
-              <XAxis dataKey={xAxisKey} tick={{ fontSize: 11, fill: 'currentColor' }} opacity={0.7} />
+              <XAxis dataKey={xAxisKey} tick={hideXAxisLabels ? false : { fontSize: 11, fill: 'currentColor' }} opacity={0.7} />
               <YAxis tick={{ fontSize: 11, fill: 'currentColor' }} opacity={0.7} />
               <Tooltip content={<CustomTooltip />} />
               <Legend wrapperStyle={{ fontSize: '11px', paddingTop: '10px' }} />
@@ -119,3 +119,4 @@ export const ChartRenderer = ({ type = 'bar', title, data = [] }) => {
     </div>
   );
 };
+ 

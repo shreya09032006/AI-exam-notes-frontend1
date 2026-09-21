@@ -10,6 +10,7 @@ const PAGE_LABELS = {
   '/generate': 'Generate Notes',
   '/quizzes': 'Quizzes',
   '/flashcards': 'Flashcards',
+  '/past-papers': 'Past Papers',
   '/library': 'My Library',
   '/pricing': 'Pricing',
   '/account': 'Account Settings',
