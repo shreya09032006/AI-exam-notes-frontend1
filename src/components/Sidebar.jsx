@@ -46,7 +46,7 @@ export const Sidebar = () => {
           </div>
           <div>
             <span className="font-display font-bold text-lg text-on-surface tracking-tight block leading-none">
-              ExamNotes <span className="text-primary font-black">AI</span>
+              STUDY<span className="text-primary font-black">GENIE</span>
             </span>
             <span className="text-[10px] font-semibold text-on-surface-variant tracking-wider uppercase">
               Academic Hub

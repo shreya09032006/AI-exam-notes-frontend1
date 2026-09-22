@@ -95,7 +95,7 @@ export const Login = () => {
             </span>
           </div>
           <h1 className="font-display text-2xl font-bold text-on-surface">
-            {tab === 'login' ? 'Welcome to ExamNotes AI' : 'Create Your Account'}
+            {tab === 'login' ? 'Welcome to STUDY GENIE' : 'Create Your Account'}
           </h1>
           <p className="text-xs text-on-surface-variant mt-1.5 font-medium">
             {tab === 'login'
