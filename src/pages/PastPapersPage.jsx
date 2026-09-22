@@ -1,4 +1,5 @@
 import React, { useState, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import html2pdf from 'html2pdf.js';
 import { useAppStore } from '../store/useAppStore';
@@ -300,14 +301,14 @@ export const PastPapersPage = () => {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 {result.highYieldTopics.map((topic, idx) => (
-                  <a
+                  <Link
                     key={idx}
-                    href={`/generate?topic=${encodeURIComponent(topic)}&subject=${encodeURIComponent(result.subject)}`}
+                    to={`/generate?topic=${encodeURIComponent(topic)}&subject=${encodeURIComponent(result.subject)}`}
                     className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-rose-500/10 text-rose-700 dark:text-rose-300 text-xs font-bold border border-rose-500/20 hover:bg-rose-500/20 transition-all"
                   >
                     <span>{topic}</span>
                     <ChevronRight className="w-3.5 h-3.5" />
-                  </a>
+                  </Link>
                 ))}
               </div>
               <p className="text-[11px] text-on-surface-variant font-medium">Click a topic to generate exam notes for it directly.</p>

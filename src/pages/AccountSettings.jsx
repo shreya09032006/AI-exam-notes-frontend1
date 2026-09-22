@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import html2pdf from 'html2pdf.js';
 import { useAppStore } from '../store/useAppStore';
@@ -225,13 +226,13 @@ export const AccountSettings = () => {
             <p className="text-xs text-on-surface-variant font-medium">{currentPlan.credits} • {user?.credits ?? 0} credits remaining</p>
           </div>
         </div>
-        <a
-          href="/pricing"
+        <Link
+          to="/pricing"
           className="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-primary hover:bg-primary-dark text-white text-xs font-bold shadow-sm transition-all"
         >
           <Sparkles className="w-4 h-4" />
           <span>{user?.subscriptionPlan === 'unlimited' ? 'Manage Plan' : 'Upgrade Plan'}</span>
-        </a>
+        </Link>
       </div>
  
       {/* Billing History Table */}
@@ -264,6 +265,7 @@ export const AccountSettings = () => {
                   <td className="py-4 text-on-surface-variant">{inv.date}</td>
                   <td className="py-4 font-bold text-on-surface">{inv.plan}</td>
                   <td className="py-4 font-extrabold text-on-surface">{inv.amount}</td>
+ 
                   <td className="py-4">
                     <span className="px-2.5 py-1 rounded-full text-[10px] font-extrabold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">
                       {inv.status}
