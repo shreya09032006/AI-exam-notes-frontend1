@@ -12,6 +12,7 @@ import { Library } from './pages/Library';
 import { Pricing } from './pages/Pricing';
 import { PastPapersPage } from './pages/PastPapersPage';
 import { AccountSettings } from './pages/AccountSettings';
+import { ClassroomPage } from './pages/ClassroomPage';
  
 // Redirects to /login if there's no authenticated user once the initial
 // session check has finished. Shows nothing (blank) during that brief check
@@ -64,6 +65,7 @@ export function App() {
         <Route path="/library" element={<Library />} />
         <Route path="/pricing" element={<Pricing />} />
         <Route path="/past-papers" element={<PastPapersPage />} />
+        <Route path="/classroom" element={<ClassroomPage />} />
         <Route path="/account" element={<AccountSettings />} />
         <Route path="/settings" element={<AccountSettings />} />
       </Route>

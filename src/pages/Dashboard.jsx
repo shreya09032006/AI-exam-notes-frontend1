@@ -268,6 +268,17 @@ export const Dashboard = () => {
         </form>
       </motion.div>
  
+      {/* Google Classroom import */}
+      <motion.div variants={itemVariants}>
+        <Link
+          to="/classroom"
+          className="flex items-center justify-between gap-3 bg-surface-container-lowest p-4 rounded-3xl border border-outline-variant/40 shadow-sm hover:border-primary/40 transition-all"
+        >
+          <span className="text-xs font-bold text-on-surface">Import notes from Google Classroom</span>
+          <ArrowRight className="w-4 h-4 text-primary" />
+        </Link>
+      </motion.div>
+
       {/* Recent Notes Grid */}
       <motion.div variants={itemVariants} className="space-y-5">
         <div className="flex items-center justify-between">
