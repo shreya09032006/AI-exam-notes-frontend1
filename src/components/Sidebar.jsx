@@ -11,8 +11,7 @@ import {
   Settings,
   LogOut,
   Zap,
-  FileSearch,
-} from 'lucide-react';
+  FileSearch, GraduationCap } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
  
 export const Sidebar = () => {
@@ -32,6 +31,7 @@ export const Sidebar = () => {
     { label: 'Quizzes', path: '/quizzes', icon: HelpCircle },
     { label: 'Flashcards', path: '/flashcards', icon: Layers },
     { label: 'Past Papers', path: '/past-papers', icon: FileSearch },
+    { label: 'Classroom', path: '/classroom', icon: GraduationCap },
     { label: 'Pricing', path: '/pricing', icon: CreditCard },
     { label: 'Account', path: '/account', icon: Settings },
   ];

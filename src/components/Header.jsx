@@ -11,6 +11,7 @@ const PAGE_LABELS = {
   '/quizzes': 'Quizzes',
   '/flashcards': 'Flashcards',
   '/past-papers': 'Past Papers',
+  '/classroom': 'Classroom',
   '/library': 'My Library',
   '/pricing': 'Pricing',
   '/account': 'Account Settings',
