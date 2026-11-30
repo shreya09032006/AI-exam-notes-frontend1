@@ -15,6 +15,8 @@
 
 </div>
 
+<p align="center">🎬 <b>Demo video:</b> <a href="https://lnkd.in/p/dKKamrRB">Watch Study Genie in action</a></p>
+
 ![Dashboard](docs/screenshots/01-dashboard.png)
 
 ---
